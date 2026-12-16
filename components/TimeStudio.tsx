@@ -84,7 +84,7 @@ export default function TimeStudio() {
   return (
     <div className="lt-shell">
       <style jsx global>{`
-        :root { color-scheme: dark; }
+        .lt-shell { color-scheme: dark; }
         .lt-shell { min-height: 100vh; background: #16130f; color: #f5f0e6; font-family: Arial, sans-serif; }
         .lt-shell * { box-sizing: border-box; }
         .lt-wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
