@@ -6,7 +6,7 @@ const links = [
   { href: "/family", label: "Family" },
   { href: "/countdown", label: "Countdown" },
   { href: "/blog", label: "Blog" },
-  { href: "/book", label: "Booking" },
+  { href: "/booking", label: "Booking" },
   { href: "/work", label: "Work" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "About" },
